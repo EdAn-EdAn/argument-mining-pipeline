@@ -45,7 +45,13 @@ Fine-tuning the internal attention layers of BERT-Tiny yields the highest **Clai
 
 ## Walkthrough Video & Visual Artifacts
 
-- **Explainer Animation**: Watch [explainer_demo.mp4](explainer_demo.mp4) (720p30 Manim walkthrough of the corpora, sliding-window formulation, and benchmark progression).
+<p align="center">
+  <a href="explainer_demo.mp4">
+    <img src="explainer_preview.gif" alt="Watch 4:3 Architecture Explainer (click for full MP4 with audio)" width="85%" />
+  </a>
+</p>
+
+- **Full Explainer Video**: Click the preview above or open [explainer_demo.mp4](explainer_demo.mp4) (`1280×960` 4:3 Ligne-Claire architecture walkthrough with audio).
 
 | Artifact | Preview | Description |
 | :--- | :---: | :--- |
