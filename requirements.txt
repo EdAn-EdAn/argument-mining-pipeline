@@ -1,0 +1,10 @@
+numpy
+scikit-learn
+nltk
+tensorflow
+tensorflow-hub
+keras
+torch
+transformers
+flask
+flask-cors

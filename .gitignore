@@ -1,0 +1,25 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Serialized weights, checkpoints, and cached embeddings
+*.pkl
+*.keras
+*.h5
+*.safetensors
+*.bin
+*.pt
+bert_claim_model/
+universal-sentence-encoder_4/
+results/
+logs/
+
+# Datasets and local scratch outputs
+Datasets/
+media/
+.DS_Store
+Thumbs.db
