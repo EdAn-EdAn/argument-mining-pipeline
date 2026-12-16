@@ -2,6 +2,10 @@
 
 
 
+
+
+
+
 <p align="center">
   <img src="hero_banner.svg" alt="AM Workspace — Argument Mining Pipeline" width="100%" />
 </p>
@@ -13,6 +17,12 @@
 > **Repository Scope:** This public repository provides the sanitized pipeline interfaces, inference protocol schemas, benchmark artifacts, and visual documentation. Raw corpora, serialized model weights (`.keras`, `.safetensors`), and cached embedding pickles are withheld.
 
 ---
+
+## Walkthrough Video & Visual Artifacts
+
+https://github.com/user-attachments/assets/e8c3dce8-98f0-4ebd-855c-3260d1513cc2
+
+- **Full Explainer Video**: Click the preview above or open [explainer_demo.mp4](explainer_demo.mp4) (`1280×960` 4:3 Ligne-Claire architecture walkthrough with audio).
 
 ## Architecture & Context Window
 
@@ -47,11 +57,7 @@ Fine-tuning the internal attention layers of BERT-Tiny yields the highest **Clai
 
 ---
 
-## Walkthrough Video & Visual Artifacts
 
-https://github.com/user-attachments/assets/eb1109a0-5225-4124-a4a4-260a81c09c6b
-
-- **Full Explainer Video**: Click the preview above or open [explainer_demo.mp4](explainer_demo.mp4) (`1280×960` 4:3 Ligne-Claire architecture walkthrough with audio).
 
 | Artifact | Preview | Description |
 | :--- | :---: | :--- |
